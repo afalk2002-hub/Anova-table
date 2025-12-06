@@ -1,0 +1,5 @@
+{
+  "name": "Password Strength ANOVA",
+  "description": "Statistical evaluation of password strength by occupational and life stage using One-Way ANOVA and AI-generated synthetic data.",
+  "requestFramePermissions": []
+}
